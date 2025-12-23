@@ -1,0 +1,827 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CELC | Centro de Estudio y Capacitación</title>
+  <meta name="description" content="CELC: Centro de Estudio y Capacitación. Cursos de Excel, Power BI, Mantenimiento de Computadoras, Electricidad, Refrigeración y Enfermería. Modalidad flexible y certificación.">
+  <meta name="theme-color" content="#0b1220">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link href="assets/css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Top glow background -->
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top nav-glass" id="top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#top" aria-label="Ir al inicio">
+        <span class="brand-mark">
+          <span class="brand-mark__dot"></span>
+          <span class="brand-mark__bar"></span>
+        </span>
+        <span class="fw-semibold">CELC</span>
+        <span class="badge text-bg-light text-dark ms-1 d-none d-sm-inline">Capacitación</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#menu" aria-controls="menu" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#programas">Programas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#metodo">Método</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resultados">Resultados</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary btn-glow px-3" href="#contacto">
+              <i class="bi bi-lightning-charge-fill me-1"></i>
+              Inscribirme
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Offcanvas mobile menu -->
+  <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="menu" aria-labelledby="menuLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="menuLabel">CELC</h5>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="d-grid gap-2">
+        <a class="btn btn-outline-light" href="#programas" data-bs-dismiss="offcanvas">Programas</a>
+        <a class="btn btn-outline-light" href="#metodo" data-bs-dismiss="offcanvas">Método</a>
+        <a class="btn btn-outline-light" href="#resultados" data-bs-dismiss="offcanvas">Resultados</a>
+        <a class="btn btn-outline-light" href="#testimonios" data-bs-dismiss="offcanvas">Testimonios</a>
+        <a class="btn btn-primary btn-glow" href="#contacto" data-bs-dismiss="offcanvas">Inscribirme</a>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="small text-secondary">
+        <i class="bi bi-shield-check me-1"></i>
+        Certificación y acompañamiento
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <header class="hero">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <div class="col-lg-7">
+          <div class="eyebrow mb-3 reveal">
+            <span class="pill">
+              <i class="bi bi-stars me-2"></i>
+              Centro de Estudio y Capacitación
+            </span>
+            <span class="pill pill-ghost">
+              <i class="bi bi-award me-2"></i>
+              Certifícate con CELC
+            </span>
+          </div>
+
+          <h1 class="display-5 fw-bold lh-sm reveal" style="--d: 80ms;">
+            Aprende habilidades reales para
+            <span class="text-gradient">trabajar, emprender</span>
+            y crecer.
+          </h1>
+
+          <p class="lead text-secondary mt-3 reveal" style="--d: 160ms;">
+            Cursos modernos, prácticos y con acompañamiento. Desde ofimática y análisis de datos
+            hasta áreas técnicas y salud.
+          </p>
+
+          <div class="d-flex flex-column flex-sm-row gap-3 mt-4 reveal" style="--d: 240ms;">
+            <a class="btn btn-primary btn-lg btn-glow" href="#programas">
+              Ver Programas <i class="bi bi-arrow-right-short ms-1"></i>
+            </a>
+            <a class="btn btn-outline-light btn-lg" href="#metodo">
+              Cómo funciona <i class="bi bi-play-circle ms-1"></i>
+            </a>
+          </div>
+
+          <div class="hero-stats mt-4 reveal" style="--d: 320ms;">
+            <div class="stat-card">
+              <div class="stat-number" data-count="6">0</div>
+              <div class="stat-label">Áreas de formación</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-count="120">0</div>
+              <div class="stat-label">Horas prácticas</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number" data-count="98">0</div>
+              <div class="stat-label">% satisfacción</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-5">
+          <div class="hero-card reveal" style="--d: 140ms;">
+            <div class="hero-card__top">
+              <div class="avatar-stack" aria-hidden="true">
+                <span class="avatar"></span><span class="avatar"></span><span class="avatar"></span>
+              </div>
+              <span class="badge rounded-pill text-bg-success">
+                <i class="bi bi-circle-fill me-1"></i> Cupos abiertos
+              </span>
+            </div>
+
+            <h2 class="h4 fw-semibold mt-3 mb-1">Inscripción rápida</h2>
+            <p class="text-secondary mb-3">Déjanos tus datos y te contactamos hoy.</p>
+
+            <form class="needs-validation" novalidate id="heroForm">
+              <div class="row g-2">
+                <div class="col-12">
+                  <label class="form-label">Nombre</label>
+                  <input class="form-control form-control-lg" type="text" name="nombre" placeholder="Tu nombre" required>
+                  <div class="invalid-feedback">Escribe tu nombre.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">WhatsApp</label>
+                  <input class="form-control form-control-lg" type="tel" name="whatsapp" placeholder="Ej: 09XXXXXXXX" required>
+                  <div class="invalid-feedback">Ingresa tu WhatsApp.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Curso de interés</label>
+                  <select class="form-select form-select-lg" name="curso" required>
+                    <option value="" selected disabled>Selecciona uno</option>
+                    <option>Excel</option>
+                    <option>Power BI</option>
+                    <option>Mantenimiento de Computadoras</option>
+                    <option>Electricidad</option>
+                    <option>Refrigeración</option>
+                    <option>Enfermería</option>
+                  </select>
+                  <div class="invalid-feedback">Selecciona un curso.</div>
+                </div>
+                <div class="col-12 d-grid mt-2">
+                  <button class="btn btn-primary btn-lg btn-glow" type="submit">
+                    Enviar <i class="bi bi-send ms-1"></i>
+                  </button>
+                </div>
+                <div class="col-12">
+                  <div class="small text-secondary text-center mt-2">
+                    <i class="bi bi-lock me-1"></i> Tus datos se usan solo para contactarte.
+                  </div>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="floating-badge d-none d-lg-flex" aria-hidden="true">
+            <i class="bi bi-lightbulb"></i>
+            <div>
+              <div class="fw-semibold">Aprendizaje práctico</div>
+              <div class="small text-secondary">Proyectos + simulación</div>
+            </div>
+          </div>
+
+          <div class="floating-badge floating-badge--right d-none d-lg-flex" aria-hidden="true">
+            <i class="bi bi-graph-up-arrow"></i>
+            <div>
+              <div class="fw-semibold">Ruta a empleo</div>
+              <div class="small text-secondary">Portafolio + CV</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-wave" aria-hidden="true"></div>
+  </header>
+
+  <!-- Programs -->
+  <section class="section" id="programas">
+    <div class="container">
+      <div class="row align-items-end g-3 mb-4">
+        <div class="col-lg-7">
+          <h2 class="h1 fw-bold reveal">Programas que te abren puertas</h2>
+          <p class="text-secondary mb-0 reveal" style="--d: 120ms;">
+            En CELC aprendes con práctica real: guías, ejercicios, evaluaciones y certificación.
+          </p>
+        </div>
+        <div class="col-lg-5 text-lg-end reveal" style="--d: 200ms;">
+          <a class="btn btn-outline-light" href="#contacto">
+            Solicitar malla <i class="bi bi-download ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="row g-3">
+        <!-- Excel -->
+        <div class="col-md-6 col-xl-4">
+          <article class="course-card reveal" style="--d: 60ms;">
+            <div class="course-icon bg-soft-1">
+              <i class="bi bi-file-earmark-spreadsheet"></i>
+            </div>
+            <h3 class="h5 fw-semibold mt-3">Excel Profesional</h3>
+            <p class="text-secondary mb-3">Desde fórmulas hasta dashboards y automatización básica.</p>
+            <ul class="course-list">
+              <li><i class="bi bi-check2"></i> Tablas dinámicas</li>
+              <li><i class="bi bi-check2"></i> Funciones avanzadas</li>
+              <li><i class="bi bi-check2"></i> Reportes listos para negocio</li>
+            </ul>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <span class="badge rounded-pill text-bg-dark border border-secondary">Intermedio</span>
+              <a href="#contacto" class="link-light text-decoration-none">
+                Me interesa <i class="bi bi-arrow-right-short"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Power BI -->
+        <div class="col-md-6 col-xl-4">
+          <article class="course-card reveal" style="--d: 120ms;">
+            <div class="course-icon bg-soft-2">
+              <i class="bi bi-bar-chart-line"></i>
+            </div>
+            <h3 class="h5 fw-semibold mt-3">Power BI</h3>
+            <p class="text-secondary mb-3">Convierte datos en decisiones con visualizaciones y DAX.</p>
+            <ul class="course-list">
+              <li><i class="bi bi-check2"></i> Modelado y ETL</li>
+              <li><i class="bi bi-check2"></i> DAX esencial</li>
+              <li><i class="bi bi-check2"></i> Dashboards ejecutivos</li>
+            </ul>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <span class="badge rounded-pill text-bg-dark border border-secondary">Alta demanda</span>
+              <a href="#contacto" class="link-light text-decoration-none">
+                Me interesa <i class="bi bi-arrow-right-short"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- PC Maintenance -->
+        <div class="col-md-6 col-xl-4">
+          <article class="course-card reveal" style="--d: 180ms;">
+            <div class="course-icon bg-soft-3">
+              <i class="bi bi-pc-display"></i>
+            </div>
+            <h3 class="h5 fw-semibold mt-3">Mantenimiento de Computadoras</h3>
+            <p class="text-secondary mb-3">Diagnóstico, reparación, software y buenas prácticas.</p>
+            <ul class="course-list">
+              <li><i class="bi bi-check2"></i> Ensamblaje y componentes</li>
+              <li><i class="bi bi-check2"></i> Formateo y drivers</li>
+              <li><i class="bi bi-check2"></i> Seguridad y respaldo</li>
+            </ul>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <span class="badge rounded-pill text-bg-dark border border-secondary">Práctico</span>
+              <a href="#contacto" class="link-light text-decoration-none">
+                Me interesa <i class="bi bi-arrow-right-short"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Electricity -->
+        <div class="col-md-6 col-xl-4">
+          <article class="course-card reveal" style="--d: 240ms;">
+            <div class="course-icon bg-soft-4">
+              <i class="bi bi-lightning"></i>
+            </div>
+            <h3 class="h5 fw-semibold mt-3">Electricidad</h3>
+            <p class="text-secondary mb-3">Instalaciones, seguridad, medición y práctica supervisada.</p>
+            <ul class="course-list">
+              <li><i class="bi bi-check2"></i> Lectura de planos</li>
+              <li><i class="bi bi-check2"></i> Tableros y protecciones</li>
+              <li><i class="bi bi-check2"></i> Normas básicas de seguridad</li>
+            </ul>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <span class="badge rounded-pill text-bg-dark border border-secondary">Técnico</span>
+              <a href="#contacto" class="link-light text-decoration-none">
+                Me interesa <i class="bi bi-arrow-right-short"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Refrigeration -->
+        <div class="col-md-6 col-xl-4">
+          <article class="course-card reveal" style="--d: 300ms;">
+            <div class="course-icon bg-soft-5">
+              <i class="bi bi-snow2"></i>
+            </div>
+            <h3 class="h5 fw-semibold mt-3">Refrigeración</h3>
+            <p class="text-secondary mb-3">Diagnóstico, mantenimiento y solución de fallas comunes.</p>
+            <ul class="course-list">
+              <li><i class="bi bi-check2"></i> Ciclo de refrigeración</li>
+              <li><i class="bi bi-check2"></i> Herramientas y mediciones</li>
+              <li><i class="bi bi-check2"></i> Mantenimiento preventivo</li>
+            </ul>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <span class="badge rounded-pill text-bg-dark border border-secondary">Servicio</span>
+              <a href="#contacto" class="link-light text-decoration-none">
+                Me interesa <i class="bi bi-arrow-right-short"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Nursing -->
+        <div class="col-md-6 col-xl-4">
+          <article class="course-card reveal" style="--d: 360ms;">
+            <div class="course-icon bg-soft-6">
+              <i class="bi bi-heart-pulse"></i>
+            </div>
+            <h3 class="h5 fw-semibold mt-3">Enfermería</h3>
+            <p class="text-secondary mb-3">Fundamentos, prácticas guiadas y protocolos esenciales.</p>
+            <ul class="course-list">
+              <li><i class="bi bi-check2"></i> Primeros auxilios</li>
+              <li><i class="bi bi-check2"></i> Bioseguridad</li>
+              <li><i class="bi bi-check2"></i> Procedimientos básicos</li>
+            </ul>
+            <div class="d-flex align-items-center justify-content-between mt-3">
+              <span class="badge rounded-pill text-bg-dark border border-secondary">Vocacional</span>
+              <a href="#contacto" class="link-light text-decoration-none">
+                Me interesa <i class="bi bi-arrow-right-short"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="note-card mt-4 reveal">
+        <div class="d-flex flex-column flex-md-row gap-3 align-items-md-center justify-content-between">
+          <div class="d-flex align-items-start gap-3">
+            <div class="note-icon"><i class="bi bi-info-circle"></i></div>
+            <div>
+              <div class="fw-semibold">¿No sabes cuál elegir?</div>
+              <div class="text-secondary">Te ayudamos con una recomendación según tu objetivo (empleo, negocio o mejora salarial).</div>
+            </div>
+          </div>
+          <a class="btn btn-outline-light" href="#contacto">
+            Quiero asesoría <i class="bi bi-chat-dots ms-1"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Method -->
+  <section class="section section-alt" id="metodo">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="h1 fw-bold reveal">Un método claro, sin enredos</h2>
+          <p class="text-secondary reveal" style="--d: 120ms;">
+            Aprendes en clases guiadas, practicas con ejercicios reales y terminas con un proyecto final
+            que te sirve para tu trabajo o emprendimiento.
+          </p>
+
+          <div class="steps mt-4">
+            <div class="step reveal" style="--d: 80ms;">
+              <div class="step-icon"><i class="bi bi-compass"></i></div>
+              <div>
+                <div class="fw-semibold">Diagnóstico y ruta</div>
+                <div class="text-secondary">Definimos nivel y objetivos para avanzar sin perder tiempo.</div>
+              </div>
+            </div>
+            <div class="step reveal" style="--d: 140ms;">
+              <div class="step-icon"><i class="bi bi-tools"></i></div>
+              <div>
+                <div class="fw-semibold">Práctica supervisada</div>
+                <div class="text-secondary">Ejercicios, tareas cortas y correcciones con feedback.</div>
+              </div>
+            </div>
+            <div class="step reveal" style="--d: 200ms;">
+              <div class="step-icon"><i class="bi bi-clipboard-check"></i></div>
+              <div>
+                <div class="fw-semibold">Proyecto + Certificación</div>
+                <div class="text-secondary">Cierre con evaluación y certificado de finalización.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="d-flex gap-3 mt-4 reveal" style="--d: 240ms;">
+            <a class="btn btn-primary btn-glow" href="#contacto">
+              Consultar horarios <i class="bi bi-calendar-event ms-1"></i>
+            </a>
+            <a class="btn btn-outline-light" href="#resultados">
+              Ver resultados <i class="bi bi-arrow-down-short ms-1"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="glass-panel reveal" style="--d: 120ms;">
+            <div class="row g-3">
+              <div class="col-12">
+                <div class="panel-header">
+                  <div class="panel-chip"><i class="bi bi-kanban"></i> Plan de estudio</div>
+                  <div class="panel-chip panel-chip--muted"><i class="bi bi-clock"></i> Flexible</div>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="mini-timeline">
+                  <div class="mini-item">
+                    <div class="mini-dot"></div>
+                    <div>
+                      <div class="fw-semibold">Semana 1–2</div>
+                      <div class="text-secondary">Fundamentos + evaluación rápida.</div>
+                    </div>
+                  </div>
+                  <div class="mini-item">
+                    <div class="mini-dot"></div>
+                    <div>
+                      <div class="fw-semibold">Semana 3–6</div>
+                      <div class="text-secondary">Práctica intensiva con casos reales.</div>
+                    </div>
+                  </div>
+                  <div class="mini-item">
+                    <div class="mini-dot"></div>
+                    <div>
+                      <div class="fw-semibold">Semana 7–8</div>
+                      <div class="text-secondary">Proyecto final + certificado.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <div class="row g-2">
+                  <div class="col-sm-6">
+                    <div class="micro-card">
+                      <i class="bi bi-people"></i>
+                      <div>
+                        <div class="fw-semibold">Grupos pequeños</div>
+                        <div class="small text-secondary">Aprendes mejor</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="micro-card">
+                      <i class="bi bi-file-earmark-check"></i>
+                      <div>
+                        <div class="fw-semibold">Material incluido</div>
+                        <div class="small text-secondary">Guías y plantillas</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="micro-card">
+                      <i class="bi bi-chat-heart"></i>
+                      <div>
+                        <div class="fw-semibold">Acompañamiento</div>
+                        <div class="small text-secondary">Soporte al alumno</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="micro-card">
+                      <i class="bi bi-patch-check"></i>
+                      <div>
+                        <div class="fw-semibold">Certificación</div>
+                        <div class="small text-secondary">Al finalizar</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="hint text-secondary small mt-3 reveal" style="--d: 200ms;">
+            <i class="bi bi-mouse2 me-1"></i> Tip: Desliza en móvil y explora secciones con el menú.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section class="section" id="resultados">
+    <div class="container">
+      <div class="row g-3 align-items-end mb-4">
+        <div class="col-lg-7">
+          <h2 class="h1 fw-bold reveal">Resultados que se notan</h2>
+          <p class="text-secondary mb-0 reveal" style="--d: 120ms;">
+            Lo importante no es “ver teoría”, sino salir haciendo. Estos son beneficios típicos al terminar.
+          </p>
+        </div>
+        <div class="col-lg-5 text-lg-end reveal" style="--d: 200ms;">
+          <span class="badge rounded-pill text-bg-dark border border-secondary px-3 py-2">
+            <i class="bi bi-rocket-takeoff me-1"></i> Enfoque práctico
+          </span>
+        </div>
+      </div>
+
+      <div class="row g-3">
+        <div class="col-md-6 col-xl-3">
+          <div class="result-card reveal">
+            <i class="bi bi-briefcase"></i>
+            <div class="fw-semibold">Más oportunidades</div>
+            <div class="text-secondary">Mejor perfil para empleo o ascenso.</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="result-card reveal" style="--d: 100ms;">
+            <i class="bi bi-speedometer2"></i>
+            <div class="fw-semibold">Mejor rendimiento</div>
+            <div class="text-secondary">Haces más en menos tiempo con método.</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="result-card reveal" style="--d: 200ms;">
+            <i class="bi bi-gear"></i>
+            <div class="fw-semibold">Habilidad práctica</div>
+            <div class="text-secondary">Diagnóstico, soluciones y protocolos.</div>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <div class="result-card reveal" style="--d: 300ms;">
+            <i class="bi bi-patch-check-fill"></i>
+            <div class="fw-semibold">Certificación</div>
+            <div class="text-secondary">Documento de respaldo al finalizar.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-band mt-4 reveal">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-8">
+            <div class="d-flex gap-3 align-items-start">
+              <div class="cta-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+              <div>
+                <h3 class="h4 mb-1 fw-semibold">¿Listo/a para comenzar?</h3>
+                <p class="mb-0 text-secondary">Escríbenos y te enviamos horarios, costos y modalidad.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="#contacto" class="btn btn-primary btn-lg btn-glow w-100 w-lg-auto">
+              Hablar con asesor <i class="bi bi-whatsapp ms-1"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section section-alt" id="testimonios">
+    <div class="container">
+      <div class="row g-3 align-items-end mb-4">
+        <div class="col-lg-7">
+          <h2 class="h1 fw-bold reveal">Lo que dicen los estudiantes</h2>
+          <p class="text-secondary mb-0 reveal" style="--d: 120ms;">
+            Testimonios de ejemplo (puedes reemplazarlos por los reales).
+          </p>
+        </div>
+        <div class="col-lg-5 text-lg-end reveal" style="--d: 200ms;">
+          <button class="btn btn-outline-light" id="shuffleTestimonials" type="button">
+            Cambiar orden <i class="bi bi-shuffle ms-1"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="row g-3" id="testimonialGrid">
+        <div class="col-md-6 col-xl-4">
+          <div class="testimonial-card reveal">
+            <div class="d-flex align-items-center gap-3">
+              <div class="t-avatar">M</div>
+              <div>
+                <div class="fw-semibold">María C.</div>
+                <div class="small text-secondary">Excel</div>
+              </div>
+            </div>
+            <p class="mt-3 mb-0 text-secondary">
+              “Aprendí tablas dinámicas y reportes. Ahora hago informes en mi trabajo en la mitad del tiempo.”
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-4">
+          <div class="testimonial-card reveal" style="--d: 120ms;">
+            <div class="d-flex align-items-center gap-3">
+              <div class="t-avatar">J</div>
+              <div>
+                <div class="fw-semibold">Javier R.</div>
+                <div class="small text-secondary">Refrigeración</div>
+              </div>
+            </div>
+            <p class="mt-3 mb-0 text-secondary">
+              “Lo práctico fue lo mejor. Salí atendiendo mantenimientos y entendiendo fallas comunes.”
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6 col-xl-4">
+          <div class="testimonial-card reveal" style="--d: 240ms;">
+            <div class="d-flex align-items-center gap-3">
+              <div class="t-avatar">A</div>
+              <div>
+                <div class="fw-semibold">Andrea P.</div>
+                <div class="small text-secondary">Power BI</div>
+              </div>
+            </div>
+            <p class="mt-3 mb-0 text-secondary">
+              “Me ayudaron a crear un dashboard completo. Ya lo muestro como portafolio en entrevistas.”
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <div class="row g-4 align-items-stretch">
+        <div class="col-lg-5">
+          <div class="contact-card reveal">
+            <h2 class="h2 fw-bold">Contacto</h2>
+            <p class="text-secondary">Completa el formulario o usa los canales directos.</p>
+
+            <div class="contact-item">
+              <i class="bi bi-whatsapp"></i>
+              <div>
+                <div class="fw-semibold">WhatsApp</div>
+                <div class="text-secondary">+593 09 XXX XXXX</div>
+              </div>
+              <a class="btn btn-sm btn-outline-light ms-auto" href="#" aria-label="Abrir WhatsApp (edita el enlace en el código)">
+                Abrir <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <i class="bi bi-envelope"></i>
+              <div>
+                <div class="fw-semibold">Correo</div>
+                <div class="text-secondary">info@celc.ec</div>
+              </div>
+              <a class="btn btn-sm btn-outline-light ms-auto" href="mailto:info@celc.ec">
+                Enviar <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+
+            <div class="contact-item">
+              <i class="bi bi-geo-alt"></i>
+              <div>
+                <div class="fw-semibold">Ubicación</div>
+                <div class="text-secondary">Guayaquil, Ecuador</div>
+              </div>
+              <a class="btn btn-sm btn-outline-light ms-auto" href="#" aria-label="Abrir ubicación (edita el enlace en el código)">
+                Ver <i class="bi bi-arrow-up-right"></i>
+              </a>
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <div class="d-flex gap-2 flex-wrap">
+              <span class="chip"><i class="bi bi-calendar2-week me-1"></i> Horarios flexibles</span>
+              <span class="chip"><i class="bi bi-person-check me-1"></i> Soporte al alumno</span>
+              <span class="chip"><i class="bi bi-patch-check me-1"></i> Certificación</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="form-card reveal" style="--d: 120ms;">
+            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-2">
+              <div>
+                <h3 class="h4 fw-semibold mb-1">Solicitar información</h3>
+                <p class="text-secondary mb-0">Te respondemos lo antes posible.</p>
+              </div>
+              <div class="small text-secondary">
+                <i class="bi bi-clock-history me-1"></i> Respuesta: 1–24h
+              </div>
+            </div>
+
+            <form class="needs-validation mt-4" novalidate id="contactForm">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Nombre y apellido</label>
+                  <input class="form-control form-control-lg" type="text" name="nombre" placeholder="Ej: Juan Pérez" required>
+                  <div class="invalid-feedback">Escribe tu nombre.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Correo</label>
+                  <input class="form-control form-control-lg" type="email" name="email" placeholder="ejemplo@correo.com" required>
+                  <div class="invalid-feedback">Ingresa un correo válido.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">WhatsApp</label>
+                  <input class="form-control form-control-lg" type="tel" name="whatsapp" placeholder="09XXXXXXXX" required>
+                  <div class="invalid-feedback">Ingresa tu WhatsApp.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Curso de interés</label>
+                  <select class="form-select form-select-lg" name="curso" required>
+                    <option value="" selected disabled>Selecciona</option>
+                    <option>Excel</option>
+                    <option>Power BI</option>
+                    <option>Mantenimiento de Computadoras</option>
+                    <option>Electricidad</option>
+                    <option>Refrigeración</option>
+                    <option>Enfermería</option>
+                  </select>
+                  <div class="invalid-feedback">Selecciona un curso.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Mensaje</label>
+                  <textarea class="form-control form-control-lg" rows="4" name="mensaje" placeholder="Cuéntanos tu objetivo (trabajo, emprendimiento, estudio)..." required></textarea>
+                  <div class="invalid-feedback">Escribe un mensaje.</div>
+                </div>
+
+                <div class="col-12 d-flex flex-column flex-sm-row gap-2">
+                  <button class="btn btn-primary btn-lg btn-glow" type="submit">
+                    Enviar solicitud <i class="bi bi-send ms-1"></i>
+                  </button>
+                  <button class="btn btn-outline-light btn-lg" type="reset">
+                    Limpiar <i class="bi bi-eraser ms-1"></i>
+                  </button>
+                </div>
+
+                <div class="col-12">
+                  <div class="alert alert-success d-none mb-0" role="alert" id="successAlert">
+                    <i class="bi bi-check-circle me-1"></i>
+                    Listo. (Demo) Tus datos fueron capturados en el navegador. Puedes conectar este formulario a WhatsApp, correo o tu backend.
+                  </div>
+                </div>
+              </div>
+            </form>
+
+            <div class="small text-secondary mt-3">
+              <i class="bi bi-code-slash me-1"></i>
+              Este sitio es 100% estático (HTML/CSS/JS). Solo abre <span class="text-light">index.html</span>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-6">
+          <div class="d-flex align-items-center gap-2">
+            <span class="brand-mark brand-mark--sm" aria-hidden="true">
+              <span class="brand-mark__dot"></span>
+              <span class="brand-mark__bar"></span>
+            </span>
+            <div>
+              <div class="fw-semibold">CELC</div>
+              <div class="small text-secondary">Centro de Estudio y Capacitación</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a class="footer-link" href="#programas">Programas</a>
+          <a class="footer-link" href="#metodo">Método</a>
+          <a class="footer-link" href="#contacto">Contacto</a>
+        </div>
+      </div>
+
+      <hr class="border-secondary my-4">
+
+      <div class="row g-3 align-items-center">
+        <div class="col-md-6 small text-secondary">
+          © <span id="year"></span> CELC. Todos los derechos reservados.
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a class="social" href="#" aria-label="Facebook (edita el enlace)">
+            <i class="bi bi-facebook"></i>
+          </a>
+          <a class="social" href="#" aria-label="Instagram (edita el enlace)">
+            <i class="bi bi-instagram"></i>
+          </a>
+          <a class="social" href="#" aria-label="TikTok (edita el enlace)">
+            <i class="bi bi-tiktok"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="to-top" id="toTop" aria-label="Volver arriba">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
